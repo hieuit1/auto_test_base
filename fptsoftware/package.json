@@ -1,0 +1,26 @@
+{
+    "name": "fptsoftware-playwright-framework",
+    "version": "1.0.0",
+    "scripts": {
+        "test": "playwright test",
+        "test:headed": "playwright test --headed",
+        "test:smoke": "playwright test tests/smoke",
+        "test:regression": "playwright test tests/regression",
+        "test:api": "playwright test tests/api",
+        "report": "playwright show-report",
+        "allure:generate": "allure generate allure-results --clean",
+        "allure:open": "allure open",
+        "lint": "eslint .",
+        "format": "prettier --write ."
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.52.0",
+        "@faker-js/faker": "^9.0.0",
+        "@types/node": "^22.0.0",
+        "allure-playwright": "^3.0.0",
+        "dotenv": "^16.5.0",
+        "eslint": "^9.0.0",
+        "prettier": "^3.0.0",
+        "typescript": "^5.8.0"
+    }
+}
